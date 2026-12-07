@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [1140-stone-game-ii](https://github.com/aniruddhsinh16/Leetcode/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/aniruddhsinh16/Leetcode/tree/master/1510-stone-game-iv) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aniruddhsinh16/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3620-network-recovery-pathways](https://github.com/aniruddhsinh16/Leetcode/tree/master/3620-network-recovery-pathways) |
 ## Graph Theory
 |  |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/aniruddhsinh16/Leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aniruddhsinh16/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Stack
 |  |
 | ------- |
@@ -112,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/aniruddhsinh16/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aniruddhsinh16/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
