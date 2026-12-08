@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0039-combination-sum](https://github.com/aniruddhsinh16/Leetcode/tree/master/0039-combination-sum) |
 | [1140-stone-game-ii](https://github.com/aniruddhsinh16/Leetcode/tree/master/1140-stone-game-ii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aniruddhsinh16/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/aniruddhsinh16/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aniruddhsinh16/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/aniruddhsinh16/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3620-network-recovery-pathways](https://github.com/aniruddhsinh16/Leetcode/tree/master/3620-network-recovery-pathways) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [1140-stone-game-ii](https://github.com/aniruddhsinh16/Leetcode/tree/master/1140-stone-game-ii) |
+| [2256-minimum-average-difference](https://github.com/aniruddhsinh16/Leetcode/tree/master/2256-minimum-average-difference) |
 ## Game Theory
 |  |
 | ------- |
