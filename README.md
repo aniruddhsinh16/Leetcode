@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0039-combination-sum](https://github.com/aniruddhsinh16/Leetcode/tree/master/0039-combination-sum) |
 | [1140-stone-game-ii](https://github.com/aniruddhsinh16/Leetcode/tree/master/1140-stone-game-ii) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/aniruddhsinh16/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1436-destination-city](https://github.com/aniruddhsinh16/Leetcode/tree/master/1436-destination-city) |
 | [1470-shuffle-the-array](https://github.com/aniruddhsinh16/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/aniruddhsinh16/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/aniruddhsinh16/Leetcode/tree/master/1672-richest-customer-wealth) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Hash Table
 |  |
 | ------- |
+| [1436-destination-city](https://github.com/aniruddhsinh16/Leetcode/tree/master/1436-destination-city) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aniruddhsinh16/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/aniruddhsinh16/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Sliding Window
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1021-remove-outermost-parentheses](https://github.com/aniruddhsinh16/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/aniruddhsinh16/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1108-defanging-an-ip-address](https://github.com/aniruddhsinh16/Leetcode/tree/master/1108-defanging-an-ip-address) |
+| [1436-destination-city](https://github.com/aniruddhsinh16/Leetcode/tree/master/1436-destination-city) |
 | [1678-goal-parser-interpretation](https://github.com/aniruddhsinh16/Leetcode/tree/master/1678-goal-parser-interpretation) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aniruddhsinh16/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/aniruddhsinh16/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
