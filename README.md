@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Math
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/aniruddhsinh16/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1140-stone-game-ii](https://github.com/aniruddhsinh16/Leetcode/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/aniruddhsinh16/Leetcode/tree/master/1510-stone-game-iv) |
 ## Minimax
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/aniruddhsinh16/Leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/aniruddhsinh16/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1108-defanging-an-ip-address](https://github.com/aniruddhsinh16/Leetcode/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/aniruddhsinh16/Leetcode/tree/master/1678-goal-parser-interpretation) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aniruddhsinh16/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -138,4 +140,12 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/aniruddhsinh16/Leetcode/tree/master/1672-richest-customer-wealth) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/aniruddhsinh16/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/aniruddhsinh16/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
