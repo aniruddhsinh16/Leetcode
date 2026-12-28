@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1929-concatenation-of-array](https://github.com/aniruddhsinh16/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aniruddhsinh16/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/aniruddhsinh16/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/aniruddhsinh16/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/aniruddhsinh16/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aniruddhsinh16/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/aniruddhsinh16/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [1436-destination-city](https://github.com/aniruddhsinh16/Leetcode/tree/master/1436-destination-city) |
 | [1512-number-of-good-pairs](https://github.com/aniruddhsinh16/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/aniruddhsinh16/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aniruddhsinh16/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/aniruddhsinh16/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Sliding Window
