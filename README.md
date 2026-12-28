@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [0039-combination-sum](https://github.com/aniruddhsinh16/Leetcode/tree/master/0039-combination-sum) |
 | [1140-stone-game-ii](https://github.com/aniruddhsinh16/Leetcode/tree/master/1140-stone-game-ii) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/aniruddhsinh16/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/aniruddhsinh16/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1436-destination-city](https://github.com/aniruddhsinh16/Leetcode/tree/master/1436-destination-city) |
 | [1470-shuffle-the-array](https://github.com/aniruddhsinh16/Leetcode/tree/master/1470-shuffle-the-array) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Hash Table
 |  |
 | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/aniruddhsinh16/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1436-destination-city](https://github.com/aniruddhsinh16/Leetcode/tree/master/1436-destination-city) |
 | [1512-number-of-good-pairs](https://github.com/aniruddhsinh16/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/aniruddhsinh16/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -160,4 +162,12 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/aniruddhsinh16/Leetcode/tree/master/1512-number-of-good-pairs) |
+## Sorting
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/aniruddhsinh16/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/aniruddhsinh16/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
