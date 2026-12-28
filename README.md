@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1436-destination-city](https://github.com/aniruddhsinh16/Leetcode/tree/master/1436-destination-city) |
 | [1470-shuffle-the-array](https://github.com/aniruddhsinh16/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/aniruddhsinh16/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/aniruddhsinh16/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/aniruddhsinh16/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/aniruddhsinh16/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aniruddhsinh16/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1071-greatest-common-divisor-of-strings](https://github.com/aniruddhsinh16/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1140-stone-game-ii](https://github.com/aniruddhsinh16/Leetcode/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/aniruddhsinh16/Leetcode/tree/master/1510-stone-game-iv) |
+| [1512-number-of-good-pairs](https://github.com/aniruddhsinh16/Leetcode/tree/master/1512-number-of-good-pairs) |
 ## Minimax
 |  |
 | ------- |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [1436-destination-city](https://github.com/aniruddhsinh16/Leetcode/tree/master/1436-destination-city) |
+| [1512-number-of-good-pairs](https://github.com/aniruddhsinh16/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aniruddhsinh16/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/aniruddhsinh16/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Sliding Window
@@ -151,4 +154,8 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/aniruddhsinh16/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/aniruddhsinh16/Leetcode/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
