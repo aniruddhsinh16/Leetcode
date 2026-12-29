@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1470-shuffle-the-array](https://github.com/aniruddhsinh16/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/aniruddhsinh16/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/aniruddhsinh16/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/aniruddhsinh16/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/aniruddhsinh16/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1773-count-items-matching-a-rule](https://github.com/aniruddhsinh16/Leetcode/tree/master/1773-count-items-matching-a-rule) |
 | [1929-concatenation-of-array](https://github.com/aniruddhsinh16/Leetcode/tree/master/1929-concatenation-of-array) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1071-greatest-common-divisor-of-strings](https://github.com/aniruddhsinh16/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1108-defanging-an-ip-address](https://github.com/aniruddhsinh16/Leetcode/tree/master/1108-defanging-an-ip-address) |
 | [1436-destination-city](https://github.com/aniruddhsinh16/Leetcode/tree/master/1436-destination-city) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/aniruddhsinh16/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1678-goal-parser-interpretation](https://github.com/aniruddhsinh16/Leetcode/tree/master/1678-goal-parser-interpretation) |
 | [1768-merge-strings-alternately](https://github.com/aniruddhsinh16/Leetcode/tree/master/1768-merge-strings-alternately) |
 | [1773-count-items-matching-a-rule](https://github.com/aniruddhsinh16/Leetcode/tree/master/1773-count-items-matching-a-rule) |
