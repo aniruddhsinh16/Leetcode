@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1108-defanging-an-ip-address](https://github.com/aniruddhsinh16/Leetcode/tree/master/1108-defanging-an-ip-address) |
 | [1436-destination-city](https://github.com/aniruddhsinh16/Leetcode/tree/master/1436-destination-city) |
 | [1678-goal-parser-interpretation](https://github.com/aniruddhsinh16/Leetcode/tree/master/1678-goal-parser-interpretation) |
+| [1768-merge-strings-alternately](https://github.com/aniruddhsinh16/Leetcode/tree/master/1768-merge-strings-alternately) |
 | [1773-count-items-matching-a-rule](https://github.com/aniruddhsinh16/Leetcode/tree/master/1773-count-items-matching-a-rule) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aniruddhsinh16/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/aniruddhsinh16/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -172,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/aniruddhsinh16/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Two Pointers
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/aniruddhsinh16/Leetcode/tree/master/1768-merge-strings-alternately) |
 <!---LeetCode Topics End-->
